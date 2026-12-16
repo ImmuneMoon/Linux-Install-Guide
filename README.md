@@ -81,6 +81,8 @@ Both tools below **erase everything on the flash drive**. Linux Mint's own [inst
 4. Click **Select target** and pick your flash drive. Check the name and size, since this is the drive that gets erased.
 5. Click **Flash!** and click **Yes** if Windows asks for permission.
 6. Wait for it to finish writing and validating, then close it.
+7. **Eject the flash drive.** In File Explorer, right-click the drive and choose **Eject**. Wait for **Safe To Remove Hardware** before you unplug it. If the drive isn't in File Explorer, use the **Safely Remove Hardware and Eject Media** icon in the taskbar's notification area instead.
+   - **"Problem Ejecting USB Mass Storage Device":** a program or window still has a file open on it. Close it, and eject again.
 
 > **Windows may say the drive needs to be formatted.** Click **Cancel**. Windows just can't read the new layout, and formatting would wipe what you just wrote.
 
@@ -93,6 +95,8 @@ If you already have [Rufus](https://rufus.ie/en/), or balenaEtcher won't run on 
 4. If Rufus asks how to write the image, choose **ISO Image mode**. If the drive won't boot later, write it again using **DD Image mode**.
 5. Click **OK** on the warning that everything on the drive will be destroyed.
 6. Wait until the bar at the bottom says **READY**, then click **CLOSE**.
+7. **Eject the flash drive.** In File Explorer, right-click the drive and choose **Eject**. Wait for **Safe To Remove Hardware** before you unplug it. If the drive isn't in File Explorer, use the **Safely Remove Hardware and Eject Media** icon in the taskbar's notification area instead.
+   - **"Problem Ejecting USB Mass Storage Device":** a program or window still has a file open on it. Close it, and eject again.
 
 ## Step 4: Start From the USB Drive
 1. Plug in the USB drive and restart the PC.
